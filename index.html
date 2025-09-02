@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>DJS COMPUTE Club Landing Page</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header">
+    <h1>DJS COMPUTE</h1>
+    <p class="tagline">Vision | Innovation | Collaboration</p>
+    <nav class="navbar">
+      <a href="#about-us">About Us</a>
+      <a href="#the-team">The Team</a>
+      <a href="#contact-us">Contact Us</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="about-us" class="section about-us">
+      <h2>About Us</h2>
+      <p>
+        DJS COMPUTE is a dynamic technology club dedicated to fostering innovation, collaboration, and learning among students passionate about computing and technology. We work on exciting projects, organize workshops, and connect students with industry professionals.
+      </p>
+    </section>
+
+    <section id="the-team" class="section the-team">
+      <h2>The Team</h2>
+      <div class="team-grid">
+        <div class="team-member">
+          <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Jane Doe" />
+          <h3>Jane Doe</h3>
+          <p>Web-Dev Lead</p>
+        </div>
+        <div class="team-member">
+          <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="John Smith" />
+          <h3>John Smith</h3>
+          <p>DA/ML Lead</p>
+        </div>
+        <div class="team-member">
+          <img src="https://randomuser.me/api/portraits/women/65.jpg" alt="Linda Lee" />
+          <h3>Linda Lee</h3>
+          <p>Design Lead</p>
+        </div>
+        <div class="team-member">
+          <img src="https://randomuser.me/api/portraits/men/76.jpg" alt="Michael Brown" />
+          <h3>Michael Brown</h3>
+          <p>Operations Lead</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact-us" class="section contact-us">
+      <h2>Contact Us</h2>
+      <form id="contactForm">
+        <label for="name">Name</label>
+        <input id="name" name="name" type="text" placeholder="Your Name" required />
+
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" placeholder="Your Email" required />
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" placeholder="Your Message" rows="5" required></textarea>
+
+        <button type="submit">Send Message</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    &copy; 2025 DJS COMPUTE Club. All rights reserved.
+  </footer>
+
+  <script>
+    // Simple form submission alert without reload
+    document.addEventListener("DOMContentLoaded", () => {
+      const form = document.getElementById("contactForm");
+      form.addEventListener("submit", (e) => {
+        e.preventDefault();
+        alert("Thank you for contacting DJS COMPUTE!");
+        form.reset();
+      });
+    });
+  </script>
+</body>
+</html>
